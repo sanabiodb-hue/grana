@@ -1,7 +1,7 @@
 
 const prefix = 'grana:' + self.registration.scope + ':';
-const cacheName = prefix + 'a06da076c7593a31';
-const files = ["assets/index-BeXX-afy.css","assets/index-DwRZBlPH.js","carteira.svg","fonts/OFL.txt","fonts/inter-latin.woff2","grana.svg","icon-192.png","icon-512.png","index.html","manifest.webmanifest"];
+const cacheName = prefix + 'b6d2b2283a3dbff0';
+const files = ["assets/index-DnqvS_oQ.js","assets/index-iwd04Hde.css","assets/pdf-B5hdmj_1.js","assets/pdf.worker.min-EipBoiTd.js","assets/pdf.worker.min-yatZIOMy.mjs","carteira.svg","fonts/OFL.txt","fonts/inter-latin.woff2","grana.svg","icon-192.png","icon-512.png","index.html","manifest.webmanifest"];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(files)));
 });
